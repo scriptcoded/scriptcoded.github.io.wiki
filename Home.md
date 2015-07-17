@@ -1,4 +1,4 @@
-Welcome to the scriptcoded.github.io wiki!
+Welcome to the scriptcoded.github.io wiki! 
 This repository is used as a development space for many of my html-based projects.
 I wouldn't say a wiki is entirely needed, but since there are already quite a lot of projects in this single repository, I thought I could just as well make wiki for it.
 
