@@ -1,0 +1,2 @@
+ProgramChat is a website which purpose is to serve as a social media where you can post a status. The big difference from other social medias is that you _program_ your posts. So if you'd like to post _"I'm feeling so happy today!"_ you'd write something like `postStatus(public, "I'm feeling so happy today!");`
+Pretty cool, huh? The actual website won't actually be hosted at Github, since php will be used. It will neither be publicly available. But the base layout and possibly some API's will be available.
